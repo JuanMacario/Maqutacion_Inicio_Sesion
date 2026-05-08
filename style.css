@@ -1,0 +1,104 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background: linear-gradient(to right, #615dd9, #1a3ec0, #9248f3);
+    min-height: 100vh;
+    margin: 0rem;
+    justify-self: center;
+}
+
+.cuadroPrincipal {
+    border-radius: 1.5rem;
+    width: 43rem;
+    height: 53rem;
+    background-color: rgb(255, 255, 255);
+    display: inline-block;
+    margin-top: 15rem;
+    justify-items: center;
+
+}
+
+.cuadroPrincipal h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 4rem;
+    padding: 3rem;
+    margin-top: 2rem;
+    border-bottom: 0.1rem solid black;
+    width: 85%;
+    text-align: center;
+}
+
+.cuadroPrincipal form {
+    margin-top: 1.5rem;
+    height: 30rem;
+}
+
+.cuadroPrincipal form input {
+    font-size: 2rem;
+    margin-top: 2rem;
+    padding: 1.8rem;
+    border: none;
+    border-bottom: 0.1rem solid black;
+    width: 30rem;
+}
+
+.cuadroPrincipal form input:focus {
+    outline: none;
+}
+
+.parrafo {
+    cursor: pointer;
+    margin-top: 2.5rem;
+    margin-left: 1rem;
+    color: rgb(111, 110, 110);
+    font-size: 1.8rem;
+    text-decoration-line: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.parrafo:hover {
+    color: rgb(77, 77, 77);
+}
+
+.cuadroPrincipal form button {
+    margin-top: 2.5rem;
+    margin-left: 1.4rem;
+    padding: 2rem 9rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(11, 2, 87);
+    color: white;
+    border-radius: 10rem;
+    cursor: pointer;
+    font-size: 2rem;
+}
+
+.cuadroPrincipal form button:hover {
+    background-color: #0903b7;
+}
+
+.cuadroPrincipal form button:active {
+    background-color: #0b03ef;
+}
+
+.pie {
+    font-size: 1.5rem;
+    margin-top: 3.5rem;
+
+}
+
+.pie a {
+    color: #030052;
+    text-decoration-line: none;
+}
+
+.pie a:hover {
+    color: #0903b7;
+}
